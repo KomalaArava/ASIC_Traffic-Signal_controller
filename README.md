@@ -1,2 +1,15 @@
-# ASIC_Traffic-Signal_controller
-Traffic Light Controller using Verilog HDL Designed and implemented a traffic light controller using Verilog HDL. Developed finite-state logic to control traffic signal sequencing. Simulated and verified the design using Icarus Verilog.
+# Traffic Light Controller using Verilog HDL
+
+## Description
+Designed and implemented a Traffic Light Controller using Verilog HDL to simulate the operation of traffic signals at a road intersection.
+
+## Features
+- Sequential traffic light operation
+- State-based control logic
+- Verilog HDL implementation
+- Functional simulation
+
+## Tools Used
+- Verilog HDL
+- Icarus Verilog
+- GTKWave 
